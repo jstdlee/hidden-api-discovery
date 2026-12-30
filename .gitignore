@@ -1,0 +1,9 @@
+# 本地运行产物（HAR、profile、venv 一律不入库）
+*.har
+*.har.gz
+work/
+web2mcp-venv/
+*-profile/
+credentials.json
+__pycache__/
+*.pyc
